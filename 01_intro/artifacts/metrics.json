@@ -1,0 +1,29 @@
+{
+  "target": "MSRP",
+  "best_model": "ExtraTrees",
+  "selection_metric": "validation RMSE in USD",
+  "test_metrics": {
+    "rmse_usd": 15405.004573132954,
+    "mae_usd": 3492.546857398075,
+    "r2": 0.949388851610196
+  },
+  "data_rows_after_cleaning": 11199,
+  "features": [
+    "Make",
+    "Model",
+    "Year",
+    "Engine Fuel Type",
+    "Engine HP",
+    "Engine Cylinders",
+    "Transmission Type",
+    "Driven_Wheels",
+    "Number of Doors",
+    "Market Category",
+    "Vehicle Size",
+    "Vehicle Style",
+    "highway MPG",
+    "city mpg",
+    "Popularity"
+  ],
+  "note": "Model predicts MSRP in USD. Test metrics were measured before final refit."
+}
