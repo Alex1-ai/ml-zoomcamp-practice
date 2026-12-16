@@ -233,3 +233,4 @@ __pycache__/
 # Jupyter checkpoints
 .ipynb_checkpoints/
 01_intro/artifacts/best_car_price_model.joblib
+04_neural_network/clothing-dataset-small/
